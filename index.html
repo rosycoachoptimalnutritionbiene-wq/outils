@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Écosystème Web-Entreprises.com by Coach Rosy — Guadeloupe</title>
+  <meta name="description" content="Web-Entreprises.com by Coach Rosy : visibilité digitale, financement Chèque TIC et leadership pour les TPE, PME et associations de Guadeloupe. 18 ans d'accompagnement." />
+  <style>
+    :root {
+      --primary: #1d1136;
+      --primary-light: #2e1b54;
+      --magenta: #d61f85;
+      --gold: #d4af37;
+      --gold-hover: #b89528;
+      --success: #16a34a;
+      --bg: #f8f7fc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #130b24 0%, var(--primary) 100%);
+      color: #fff;
+      padding: 2.6rem 1.2rem 2.2rem;
+      text-align: center;
+      border-bottom: 4px solid var(--magenta);
+    }
+    header .badge-top {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.18);
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 0.35rem 1rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.9rem;
+    }
+    header h1 { font-size: 2.1rem; font-weight: 800; margin-bottom: 0.3rem; letter-spacing: -0.01em; }
+    header h1 span.dot-com { color: var(--magenta); }
+    header .byline { font-size: 1.35rem; font-style: italic; color: var(--gold); font-weight: 600; margin-bottom: 0.9rem; }
+    header p.subtitle { font-size: 1rem; color: #e2e8f0; max-width: 740px; margin: 0 auto 1.4rem; }
+    nav.main-nav {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem;
+      background: #fff; padding: 0.8rem 1rem; border-bottom: 1px solid var(--border);
+      position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    nav.main-nav a {
+      text-decoration: none; color: var(--primary); font-weight: 600; font-size: 0.9rem;
+      padding: 0.45rem 0.9rem; border-radius: 8px; transition: all 0.2s;
+    }
+    nav.main-nav a:hover { background: #fdf2f8; color: var(--magenta); }
+    .container { max-width: 1080px; margin: 0 auto; padding: 2.2rem 1.2rem; }
+    section { margin-bottom: 3.5rem; scroll-margin-top: 75px; }
+    .section-tag {
+      display: inline-block; color: var(--magenta); font-weight: 700; font-size: 0.8rem;
+      text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.35rem;
+    }
+    h2 { font-size: 1.65rem; color: var(--primary); margin-bottom: 0.8rem; }
+    h3 { font-size: 1.22rem; color: var(--primary); margin-bottom: 0.5rem; }
+    .lead { font-size: 1.05rem; color: #334155; margin-bottom: 1.6rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.2rem 0; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 0.8rem 1.4rem; border-radius: 8px; font-weight: 700; font-size: 0.95rem;
+      text-decoration: none; cursor: pointer; border: none; transition: transform 0.15s, background 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-gold { background: var(--gold); color: #130b24; }
+    .btn-gold:hover { background: var(--gold-hover); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-light); }
+    .btn-whatsapp { background: var(--success); color: #fff; }
+    .btn-whatsapp:hover { background: #15803d; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.4rem; }
+    .grid-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 1.4rem; }
+    @media (max-width: 520px) { .grid-tools { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.6rem; box-shadow: 0 2px 8px rgba(29, 17, 54, 0.04);
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card.highlight { border: 2px solid var(--gold); }
+    .offer-badge {
+      display: inline-block; background: #f3e8ff; color: var(--primary); font-size: 0.75rem;
+      font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 6px; margin-bottom: 0.7rem; text-transform: uppercase;
+    }
+    .offer-badge.gold { background: #fef3c7; color: #92400e; }
+    .for-who { font-size: 0.92rem; color: #475569; }
+    .card ul { list-style: none; margin: 0.9rem 0; }
+    .card ul li { padding-left: 1.35rem; position: relative; margin-bottom: 0.5rem; font-size: 0.94rem; }
+    .card ul li::before { content: "✓"; position: absolute; left: 0; color: var(--magenta); font-weight: 800; }
+    .excl { font-size: 0.82rem; color: var(--muted); font-style: italic; }
+    .price-box { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+    .price-main { font-size: 1.25rem; font-weight: 800; color: var(--primary); }
+    .price-main s { font-size: 0.85rem; font-weight: 400; color: var(--muted); }
+    .price-sub { font-size: 0.83rem; color: var(--muted); margin-top: 0.2rem; }
+    .info-banner {
+      background: #fefce8; border-left: 4px solid var(--gold); padding: 1.25rem;
+      border-radius: 8px; margin-top: 1.6rem; font-size: 0.95rem;
+    }
+    label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.35rem; margin-top: 0.9rem; }
+    input[type="text"], textarea, select {
+      width: 100%; padding: 0.7rem 0.9rem; border: 1px solid #cbd5e1; border-radius: 8px;
+      font-size: 0.95rem; font-family: inherit;
+    }
+    textarea { min-height: 90px; resize: vertical; }
+    .lever-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0.65rem 0; border-bottom: 1px solid var(--border); gap: 1rem;
+    }
+    .lever-row span { font-size: 0.92rem; font-weight: 500; }
+    .lever-row select { width: 155px; flex-shrink: 0; }
+    .score-display { background: #fdf2f8; padding: 1.1rem; border-radius: 8px; margin-top: 1.1rem; text-align: center; }
+    .score-display strong { font-size: 1.4rem; color: var(--magenta); }
+    .score-display p { margin-top: 0.4rem; font-size: 0.92rem; }
+    .saved-msg { color: var(--success); font-weight: 600; font-size: 0.9rem; margin-left: 0.6rem; }
+    footer {
+      background: var(--primary); color: #e2e8f0; text-align: center; padding: 2.4rem 1rem;
+      font-size: 0.9rem; border-top: 4px solid var(--gold);
+    }
+    footer strong { color: #fff; }
+    footer p { margin-bottom: 0.4rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge-top">Écosystème • Petit-Bourg • Jarry • Les Abymes • Guadeloupe</div>
+    <h1>Web-Entreprises<span class="dot-com">.com</span></h1>
+    <div class="byline">by Coach Rosy</div>
+    <p class="subtitle">Communication • Projets d'entreprise &amp; Ingénierie Chèque TIC • Leadership &amp; Bien-Être</p>
+    <div class="btn-group" style="justify-content: center;">
+      <a href="https://tidycal.com/web-entreprises/bilan-digital" target="_blank" rel="noopener" class="btn btn-gold">📅 Demander mon Audit d'Éligibilité (4 places ouvertes ce trimestre)</a>
+      <a href="https://wa.me/590691252269" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 Écrire à Coach Rosy (06 91 25 22 69)</a>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <a href="#offres">🏠 Offres Web-Entreprises.com</a>
+    <a href="#outils-tomes">📘 Outils des 3 Tomes</a>
+    <a href="#cercle">🤝 Cercle d'Impact 971</a>
+    <a href="#masterclass">🎟️ Masterclass &amp; Vitalité</a>
+  </nav>
+
+  <main class="container">
+
+    <!-- SECTION 1 : OFFRES -->
+    <section id="offres">
+      <span class="section-tag">18 ans d'accompagnement en Guadeloupe</span>
+      <h2>Propulsez votre entreprise avec Web-Entreprises.com et Coach Rosy</h2>
+      <p class="lead">
+        À travers l'agence <strong>Web-Entreprises.com</strong> et son accompagnement personnel en tant que <strong>Coach Rosy</strong>,
+        Rose-Marie SOUDAIN aide les créateurs, les dirigeants de TPE/PME et les associations de Guadeloupe à structurer leur
+        visibilité digitale, mobiliser les financements régionaux (Chèque TIC) et développer des alliances durables.
+      </p>
+
+      <div class="grid-2">
+        <!-- OFFRE 0 : PARCOURS 90 JOURS -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Accompagnement Coach Rosy • Démarrage 11/01/2027</span>
+            <h3>Parcours 90 Jours (Créatrices &amp; Porteurs de projet)</h3>
+            <p class="for-who"><strong>Pour qui :</strong> salarié(e)s en reconversion, porteurs de projet et créatrices qui veulent bâtir une offre rentable avant de se lancer.</p>
+            <ul>
+              <li>Structuration de l'offre et tarification à la valeur</li>
+              <li>Feuille de route commerciale sur 90 jours</li>
+              <li>Préparation de l'immatriculation et des financements</li>
+            </ul>
+          </div>
+          <div class="price-box">
+            <div class="price-main">Groupe : 390 € <s>590 €</s></div>
+            <div class="price-sub">Payable en 3 × 130 € • Individuel : 390 € (5 séances) ou 590 € (8 séances) • TVA non applicable, art. 293 B CGI</div>
+          </div>
+        </div>
+
+        <!-- OFFRE 1 : PACK ESSENTIEL -->
+        <div class="card highlight">
+          <div>
+            <span class="offer-badge gold">Web-Entreprises.com • Jusqu'à 80 % financé</span>
+            <h3>Pack « Essentiel » — Chèque TIC</h3>
+            <p class="for-who"><strong>Pour qui :</strong> TPE et associations de Guadeloupe sans présence web solide.</p>
+            <ul>
+              <li>Site une page à votre nom (systeme.io)</li>
+              <li>Textes et référencement sur 3 mots-clés</li>
+              <li>Fiche Google de votre établissement</li>
+              <li>Formulaire de contact relié à une liste d'e-mails</li>
+              <li>Tutoriel vidéo de prise en main</li>
+            </ul>
+            <p class="excl">Non compris : nom de domaine, hébergement et maintenance après la 1re année.</p>
+          </div>
+          <div class="price-box">
+            <div class="price-main">1 500 € <span style="font-size:0.9rem; font-weight:600;">(reste à charge estimé : 300 €)</span></div>
+            <div class="price-sub"><strong>+ Montage du dossier Chèque TIC : 150 €</strong> (prestation séparée, réglée au dépôt de la demande, non subventionnée)</div>
+            <div class="price-sub">TVA non applicable, art. 293 B CGI • Signature et acompte de 40 % (600 €) après l'accord de la Région, solde de 60 % à la livraison</div>
+          </div>
+        </div>
+
+        <!-- OFFRE 2 : IMPULSION & EXPANSION -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Web-Entreprises.com • 4 dirigeants / trimestre</span>
+            <h3>Pack « Impulsion &amp; Expansion »</h3>
+            <p class="for-who"><strong>Pour qui :</strong> entreprises qui ouvrent un lieu, lancent une offre majeure ou fêtent un cap (30 à 45 jours).</p>
+            <ul>
+              <li><strong>Avant :</strong> teasing vidéo, campagne ciblée 971 et invitations VIP</li>
+              <li><strong>Pendant :</strong> coordination de l'événement, photos et vidéos</li>
+              <li><strong>Après :</strong> vidéo récapitulative et campagne de conversion sur 60 jours</li>
+            </ul>
+            <p class="excl">Éligible au Chèque TIC selon le périmètre du projet.</p>
+          </div>
+          <div class="price-box">
+            <div class="price-main">2 500 € ou 4 500 € (complet)</div>
+            <div class="price-sub">TVA non applicable, art. 293 B CGI • 2 500 € : 40 % à la signature, 60 % à la livraison • 4 500 € : 40 % à la signature, 30 % à mi-parcours, 30 % à la livraison</div>
+          </div>
+        </div>
+
+        <!-- OFFRE 3 : CROISSANCE CONTINUE -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Web-Entreprises.com • Antilles-Guyane</span>
+            <h3>Pack « Croissance Continue »</h3>
+            <p class="for-who"><strong>Pour qui :</strong> PME établies qui veulent des clients réguliers sur 3 à 6 mois.</p>
+            <ul>
+              <li>8 à 12 contenus orientés conversion chaque mois</li>
+              <li>Pilotage publicitaire local (Meta / Google Ads) et fiche Google</li>
+              <li>1 activation événementielle par trimestre (portes ouvertes, afterwork)</li>
+            </ul>
+          </div>
+          <div class="price-box">
+            <div class="price-main">1 200 € à 2 200 € / mois</div>
+            <div class="price-sub">Hors budget publicitaire • TVA non applicable, art. 293 B CGI</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <strong>💡 Levier financement — Chèque TIC Guadeloupe &amp; Association Ô INSERTION :</strong>
+        avant tout engagement, Web-Entreprises.com vérifie votre éligibilité au Chèque TIC : jusqu'à 80 % d'aide (plafond 10 000 €),
+        entreprise ou association implantée en Guadeloupe avec une activité régulière, un chèque par entreprise et par an, réalisation sous 4 mois.
+        Seul le montage du dossier (150 €) est réglé au dépôt de la demande ; le pack est signé et payé après l'accord de la Région. En cas de refus, ces 150 € sont déduits si vous lancez votre projet en paiement direct sous 15 jours. Pour les porteurs de projet en insertion et les associations,
+        découvrez aussi les actions de l'association <strong>Ô INSERTION</strong>.
+      </div>
+    </section>
+
+    <!-- SECTION 2 : OUTILS DES 3 TOMES -->
+    <section id="outils-tomes">
+      <span class="section-tag">Tomes 1, 2 &amp; 3 • Diagnostic &amp; boussole</span>
+      <h2>Les outils de la trilogie</h2>
+      <p class="lead">Trois livres, trois moments : vous hésitez à vous lancer (Tome 1), votre entreprise tourne mais ne décolle pas (Tome 2), vous voulez passer au réseau et à l'expansion (Tome 3).</p>
+
+      <div class="grid-tools">
+        <!-- TOME 1 -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Tome 1 • Votre métier ne vous va plus</span>
+            <h3>La grille de décision (7 questions)</h3>
+            <p class="for-who">Répondez par oui ou par non. Une réponse « presque » compte comme un non.</p>
+            <div id="t1Container"></div>
+            <div class="score-display">
+              <strong id="t1Total">0 / 7</strong>
+              <p id="t1Advice">Cochez vos réponses pour obtenir votre lecture.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOME 2 -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Tome 2 • Votre entreprise tourne, mais ne décolle pas</span>
+            <h3>La grille des 10 leviers (/30)</h3>
+            <p class="for-who">Notez chaque levier de 0 (pas du tout) à 3 (tout à fait).</p>
+            <div id="leversContainer"></div>
+            <div class="score-display">
+              <strong id="scoreTotal">0 / 30</strong>
+              <p id="scoreAdvice">Sélectionnez vos notes pour obtenir votre diagnostic.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOME 3 -->
+        <div class="card">
+          <div>
+            <span class="offer-badge">Tome 3 • Bâtir et rayonner en Guadeloupe</span>
+            <h3>Ma déclaration de vision &amp; mon cap 90 jours</h3>
+            <p class="for-who">Sauvegarde privée sur votre appareil.</p>
+            <label for="vision3ans">Mon entreprise existe pour être la référence qui propulse… (qui, quel résultat, grâce à quoi) :</label>
+            <textarea id="vision3ans" placeholder="Ex : … les TPE de l'agroalimentaire de Grande-Terre, en leur apportant des clients réguliers grâce à…"></textarea>
+            <label for="cap90j">Mon objectif n°1 sur les 90 prochains jours :</label>
+            <input type="text" id="cap90j" placeholder="Ex : Signer 5 nouveaux clients" />
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-primary" onclick="saveVision()">💾 Sauvegarder ma feuille de route</button>
+            <span id="visionSavedMsg" class="saved-msg"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 : CERCLE -->
+    <section id="cercle">
+      <span class="section-tag">10 dirigeants • 1 seul par métier • zéro concurrence</span>
+      <h2>Cercle d'Impact &amp; Leadership Guadeloupe</h2>
+      <p class="lead">
+        Une alliance privée de dirigeants sélectionnés au sein de l'écosystème Web-Entreprises.com by Coach Rosy.
+        Rencontre mensuelle autour d'un petit-déjeuner (8 h 00 – 10 h 00, axe Petit-Bourg / Jarry / Pointe-à-Pitre) ;
+        1re rencontre le <strong>jeudi 18 mars 2027 à La Canopée Enchantée, Les Abymes</strong>.
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <div>
+            <h3>Les 3 avantages des membres</h3>
+            <ul>
+              <li><strong>Vitrine Média Croisée :</strong> une capsule vidéo mensuelle relayée sur les réseaux et statuts WhatsApp des 10 dirigeants.</li>
+              <li><strong>Opportunités &amp; financements :</strong> codéveloppement, veille sur les aides locales (Chèque TIC) et recommandations qualifiées.</li>
+              <li><strong>Énergie du leader :</strong> équilibre mental et physique du dirigeant, animé par Coach Rosy.</li>
+            </ul>
+            <div class="info-banner" style="margin-top:0.8rem;">
+              <strong>Statut membres fondateurs (5 places ouvertes) :</strong><br />
+              • Phase 1 (mois 1 à 3) : accès offert sur sélection (chacun règle son petit-déjeuner).<br />
+              • Phase 2 (dès le mois 4) : 225 € / trimestre ou 800 € / an (petits-déjeuners et capsule vidéo inclus • TVA non applicable, art. 293 B CGI).
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Candidater pour représenter votre secteur</h3>
+            <label for="candName">Prénom &amp; nom :</label>
+            <input type="text" id="candName" />
+            <label for="candCompany">Entreprise &amp; commune :</label>
+            <input type="text" id="candCompany" />
+            <label for="candSector">Secteur d'activité (exclusivité métier — entreprise de plus d'un an) :</label>
+            <input type="text" id="candSector" />
+            <label for="candGoal">Votre priorité d'expansion sur 6 mois :</label>
+            <select id="candGoal">
+              <option>Attirer plus de clients qualifiés en Guadeloupe</option>
+              <option>Ouvrir un nouveau local / point de vente</option>
+              <option>Structurer ma visibilité digitale et la financer (Chèque TIC)</option>
+              <option>M'étendre vers la Martinique, la Guyane ou la Caraïbe</option>
+            </select>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn-whatsapp" onclick="sendCercleWhatsApp()">💬 Envoyer ma candidature à Coach Rosy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 : MASTERCLASS & VITALITÉ -->
+    <section id="masterclass">
+      <span class="section-tag">Événement &amp; vitalité du dirigeant</span>
+      <h2>Lancement du Tome 3 &amp; rendez-vous bien-être</h2>
+      <div class="grid-2">
+        <div class="card highlight">
+          <div>
+            <span class="offer-badge gold">Jeudi 18 février 2027 • 30 places</span>
+            <h3>Petit-Déjeuner Masterclass &amp; dédicaces</h3>
+            <p style="font-style:italic; margin-bottom:0.6rem;">« Bâtir et rayonner en Guadeloupe : les clés du leadership entrepreneurial et de l'expansion »</p>
+            <p class="for-who"><strong>Pour qui :</strong> dirigeants de TPE et PME, artisans, commerçants, indépendants et responsables d'associations dont l'activité existe déjà.</p>
+            <ul>
+              <li><strong>Horaire &amp; lieu :</strong> 7 h 30 – 10 h 30 • La Canopée Enchantée, Les Abymes</li>
+              <li><strong>Pass Masterclass</strong> + Tome 3 dédicacé : 39 € (20 places)</li>
+              <li><strong>Pass VIP Expansion</strong> (+ séance individuelle de 30 min avec Coach Rosy) : 59 € (10 places)</li>
+            </ul>
+            <p class="excl">Billetterie ouverte du 28 janvier au 16 février 2027.</p>
+          </div>
+          <div class="btn-group">
+            <!-- Remplacer par le lien Billetweb le 28/01/2027 -->
+            <a id="masterclassBtn" href="https://wa.me/590691252269?text=TOME%203%20%E2%80%94%20Je%20souhaite%20%C3%AAtre%20pr%C3%A9venu(e)%20%C3%A0%20l'ouverture%20de%20la%20billetterie%20du%2018%20f%C3%A9vrier." target="_blank" rel="noopener" class="btn btn-gold">🎟️ Être prévenu(e) de l'ouverture</a>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <span class="offer-badge">Énergie &amp; cohésion • Coach Rosy</span>
+            <h3>Petit-Bourg Respire, MegaWalk &amp; nutrition</h3>
+            <p class="for-who">La clarté stratégique d'un dirigeant commence par son énergie physique et mentale.</p>
+            <ul>
+              <li><strong>Marches matinales Petit-Bourg Respire &amp; MegaWalk :</strong> rendez-vous sportifs et ressourcement (invitations privilégiées pour les membres du Cercle).</li>
+              <li><strong>Bilan bien-être &amp; nutrition :</strong> accompagnement personnalisé forme et vitalité par Coach Rosy.</li>
+            </ul>
+          </div>
+          <div class="btn-group">
+            <a href="https://respire.web-entreprises.com" target="_blank" rel="noopener" class="btn btn-primary">🌿 Rejoindre Petit-Bourg Respire</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Écosystème Web-Entreprises.com by Coach Rosy</strong></p>
+    <p>Activité commerciale : Web-Entreprises.com • Accompagnement : Coach Rosy (18 ans d'accompagnement)</p>
+    <p>Tél / WhatsApp : 06 91 25 22 69 • Fixe : 05 90 55 35 14 • E-mail : contact@web-entreprises.com</p>
+    <p>Entité juridique : Rose-Marie SOUDAIN (EI) — Roujol, 97170 Petit-Bourg, Guadeloupe • SIRET : 940 169 519 00011 • TVA non applicable, art. 293 B du CGI</p>
+  </footer>
+
+  <script>
+    const WA = "https://wa.me/590691252269";
+    const store = {
+      get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+      set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    };
+
+    /* TOME 3 — Vision */
+    function saveVision() {
+      store.set("rosy_vision_3ans", document.getElementById("vision3ans").value);
+      store.set("rosy_cap_90j", document.getElementById("cap90j").value);
+      const msg = document.getElementById("visionSavedMsg");
+      msg.textContent = "✓ Feuille de route enregistrée !";
+      setTimeout(() => { msg.textContent = ""; }, 3000);
+    }
+
+    /* TOME 1 — 7 questions */
+    const t1Questions = [
+      "Je sais nommer précisément ce qui ne va plus (ni usure passagère, ni épuisement à soigner).",
+      "Mon idée s'appuie sur des compétences que je possède déjà.",
+      "Je peux écrire mon offre en une phrase, avec un « qui » précis.",
+      "J'ai parlé à au moins dix personnes de ma cible et noté leurs mots.",
+      "Au moins une personne m'a payé(e), même une petite somme.",
+      "Je connais mon coût de vie mensuel et le chiffre d'affaires nécessaire pour le couvrir.",
+      "Je peux construire cette activité à côté de mes revenus actuels pendant au moins six mois."
+    ];
+    function buildT1() {
+      const c = document.getElementById("t1Container");
+      t1Questions.forEach((q, i) => {
+        const row = document.createElement("div");
+        row.className = "lever-row";
+        row.innerHTML = `<span>${i + 1}. ${q}</span>
+          <select aria-label="Question ${i + 1}" onchange="updateT1()">
+            <option value="0">Non</option><option value="1">Oui</option>
+          </select>`;
+        c.appendChild(row);
+      });
+    }
+    function updateT1() {
+      let total = 0;
+      document.querySelectorAll("#t1Container select").forEach(s => total += parseInt(s.value, 10));
+      document.getElementById("t1Total").textContent = `${total} / 7`;
+      const a = document.getElementById("t1Advice");
+      if (total >= 6) a.textContent = "Vous êtes en démarrage : statut, premiers clients, rythme et tarifs. Le Parcours 90 jours est fait pour cette étape.";
+      else if (total >= 3) a.textContent = "Le projet existe, il lui manque des preuves. Traitez vos « non » un par un — le Parcours 90 jours vous y aide pas à pas.";
+      else a.textContent = "Vous êtes encore dans l'envie, et c'est légitime. Prochaine action : dix conversations ce mois-ci (Tome 1, chapitre 5).";
+    }
+
+    /* TOME 2 — 10 leviers */
+    const leversList = [
+      "1. Résilience — je tire une leçon d'un refus et je repars",
+      "2. Persévérance — je développe mon entreprise chaque semaine",
+      "3. Attitude positive — je cherche des solutions plutôt que des excuses",
+      "4. Joie et foi — je garde l'élan et la confiance",
+      "5. Le client idéal — une cible et une offre claires",
+      "6. Être trouvé — visibilité Google et avis récents",
+      "7. Le parcours de vente — du premier contact à l'achat, devis relancés",
+      "8. Les chiffres — 5 indicateurs suivis chaque mois",
+      "9. Le temps du dirigeant — administratif délégué, aides anticipées",
+      "10. La régularité — une publication chaque semaine"
+    ];
+    function buildLevers() {
+      const container = document.getElementById("leversContainer");
+      leversList.forEach((label) => {
+        const row = document.createElement("div");
+        row.className = "lever-row";
+        row.innerHTML = `<span>${label}</span>
+          <select aria-label="${label}" onchange="updateScore()">
+            <option value="0">0 - Pas du tout</option>
+            <option value="1">1 - Un peu</option>
+            <option value="2">2 - En partie</option>
+            <option value="3">3 - Tout à fait</option>
+          </select>`;
+        container.appendChild(row);
+      });
+    }
+    function updateScore() {
+      let total = 0;
+      document.querySelectorAll("#leversContainer select").forEach(s => total += parseInt(s.value, 10));
+      document.getElementById("scoreTotal").textContent = `${total} / 30`;
+      const advice = document.getElementById("scoreAdvice");
+      if (total >= 24) {
+        advice.textContent = "Fondations solides : votre cap est un changement d'échelle. Le Tome 3, la Masterclass du 18 février et le Cercle d'Impact sont faits pour vous.";
+      } else if (total >= 15) {
+        advice.textContent = "Votre entreprise tient, mais deux ou trois leviers la retiennent : vos notes de 0 et de 1. Demandez votre Audit d'Éligibilité (30 min, offert) pour choisir par où commencer.";
+      } else {
+        advice.textContent = "Vous portez beaucoup seul(e). L'Audit d'Éligibilité (30 min, offert) vérifie vos droits au Chèque TIC et fixe vos 2 ou 3 priorités.";
+      }
+    }
+
+    /* CERCLE — candidature */
+    function sendCercleWhatsApp() {
+      const v = id => document.getElementById(id).value.trim() || "[Non renseigné]";
+      const text = `Bonjour Coach Rosy, je candidate pour représenter mon secteur au Cercle d'Impact & Leadership Guadeloupe (18 mars 2027, La Canopée Enchantée) :
+• Nom : ${v("candName")}
+• Entreprise / Commune : ${v("candCompany")}
+• Secteur : ${v("candSector")}
+• Priorité à 6 mois : ${document.getElementById("candGoal").value}`;
+      window.open(`${WA}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const v3 = store.get("rosy_vision_3ans");
+      const c90 = store.get("rosy_cap_90j");
+      if (v3) document.getElementById("vision3ans").value = v3;
+      if (c90) document.getElementById("cap90j").value = c90;
+      buildT1();
+      buildLevers();
+    });
+  </script>
+</body>
+</html>
